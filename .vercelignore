@@ -1,0 +1,5 @@
+docs
+.taste-skill
+.env*
+.vercel
+*.log
